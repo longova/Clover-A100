@@ -1,0 +1,8 @@
+torch==2.11.0+cu128
+triton==3.6.0
+transformers==5.19.0
+accelerate==1.14.0
+tokenizers==0.23.1
+huggingface-hub==1.31.0
+safetensors==0.8.0
+jinja2>=3.1,<4

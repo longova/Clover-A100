@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.ruff_cache/
+models/
+*.safetensors
+*.log
+.env
+reports/

@@ -1,0 +1,25 @@
+Clover-A100
+Unofficial community inference software for NVIDIA A100.
+
+Original contributions to Clover-A100
+Copyright 2026 longova
+
+The code in clover_a100/attention.py and clover_a100/diffusion.py adapts
+portions of the Clover Hugging Face model implementation.
+Copyright 2025 The Qwen Team and The HuggingFace Inc. team. All rights reserved.
+DiffuSpace added block denoising, Gated DeltaNet preview and clean-state caches.
+Clover-A100 adds query chunking, a single-request decoder and device-side
+block updates. See the Apache License, Version 2.0 in LICENSE.
+
+Clover checkpoint source and attributions
+https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview/tree/d7fc9c15baa685238a559e8823621abd609c2593
+https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview/blob/d7fc9c15baa685238a559e8823621abd609c2593/ATTRIBUTIONS.md
+Upstream model assets are copyright 2026 Alibaba Cloud. Weights, tokenizer
+assets and chat template are obtained separately from the model publisher.
+
+The self-speculative decoder follows the entropy acceptance and penalty
+logic described by WilliamZR in SGLang PR #46927 (Apache-2.0).
+https://github.com/WilliamZR/sglang/tree/c9e91eb84484f8cd74dde7c842931eb614aabe9a/python/sglang/srt/speculative
+This implementation runs directly on the Hugging Face model and uses its
+own SM80 kernels, state selection and graph replay. No SGLang runtime is
+bundled. Upstream names identify compatibility and provenance only.
